@@ -1,0 +1,27 @@
+EXCEL FORMULAS 
+-------------------------------
+
+1. SUM()
+2. AVERAGE()
+3. PERCENTAGE = [CELL]/400*100
+4. PASS/FAIL 
+	SUPPOSE PASSING PERCENTAGE IS 40%
+	IF(H3>=40,"PASS","FAIL")
+	
+5. GRADES
+	IF(H3>=90,"A+",
+	IF(H3>=80,"A",
+	IF(H3>=70,"B",
+	IF(H3>=60,"C",
+	IF(H3>=40,"D","F")))))
+	
+6. MAX()
+7. MIN()
+8. RANDOMBETWEEN()
+9. ROMAN
+10. POWER([CELL],2)
+11. POWER([CELL],3)
+12. UPPER()
+13. LOWER()
+14. PROPER()
+	
